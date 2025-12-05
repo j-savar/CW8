@@ -5,16 +5,30 @@ public class Address {
     private String city;
     private String postalCode;
     private String neighborhood;
+    private User user;
     //private User user;
 
 
     public Address() {
     }
 
-    public Address(String city, String postalCode, String neighborhood) {
+    public User getUser() {
+        return user;
+    }
+
+    public Address(String city, String postalCode, String neighborhood , User user) {
         this.city = city;
         this.postalCode = postalCode;
         this.neighborhood = neighborhood;
+        this.user = user;
+    }
+
+    public Address(Integer id, String city, String postalCode, String neighborhood, User user) {
+        this.id = id;
+        this.city = city;
+        this.postalCode = postalCode;
+        this.neighborhood = neighborhood;
+        this.user = user;
     }
 
     public Integer getId() {
@@ -47,5 +61,16 @@ public class Address {
 
     public void setNeighborhood(String neighborhood) {
         this.neighborhood = neighborhood;
+    }
+
+    @Override
+    public String toString() {
+        return "Address{" +
+                "id=" + id +
+                ", city='" + city + '\'' +
+                ", postalCode='" + postalCode + '\'' +
+                ", neighborhood='" + neighborhood + '\'' +
+                ", user=" + user +
+                '}';
     }
 }
