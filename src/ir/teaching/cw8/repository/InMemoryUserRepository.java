@@ -13,4 +13,9 @@ public class InMemoryUserRepository implements  UserRepository {
     public void save(User user) {
         users.add(user);
     }
+
+    @Override
+    public User findUserById(Integer id) {
+        return null;
+    }
 }

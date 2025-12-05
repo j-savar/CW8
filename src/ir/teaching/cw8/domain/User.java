@@ -5,10 +5,9 @@ package ir.teaching.cw8.domain;
 
 public class User {
     //
-    private Long id;
+    private Integer id;
     private String firstName;
     private String lastName;
-    private Address address;
 
     public User() {}
 
@@ -17,11 +16,17 @@ public class User {
         this.lastName = lastName;
     }
 
-    public Long getId() {
+    public User(Integer id, String firstName, String lastName) {
+        this.id = id;
+        this.firstName = firstName;
+        this.lastName = lastName;
+    }
+
+    public Integer getId() {
         return id;
     }
 
-    public void setId(Long id) {
+    public void setId(Integer id) {
         this.id = id;
     }
 
@@ -41,4 +46,12 @@ public class User {
         this.lastName = lastName;
     }
 
+    @Override
+    public String toString() {
+        return "User{" +
+                "id=" + id +
+                ", firstName='" + firstName + '\'' +
+                ", lastName='" + lastName + '\'' +
+                '}';
+    }
 }
